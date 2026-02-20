@@ -544,7 +544,7 @@ export const InteractiveMap: React.FC<InteractiveMapProps> = ({
           {/* Ground & Fog */}
           <rect x="0" y="520" width={totalWidth} height="130" fill="url(#fogGrad)" />
           <rect x="0" y="630" width={totalWidth} height="20" fill={!isSunny ? "#94a3b8" : "#cbd5e1"} className="transition-all duration-2000" />
-          <rect x="0" y="650" width={totalWidth} height="150" fill={groundColor} className="transition-all duration-2000" />
+          <rect x="0" y="650" width={totalWidth} height="350" fill={groundColor} className="transition-all duration-2000" />
           
           <text x="60" y="750" fill="white" opacity="0.15" style={{ fontSize: '8px', fontWeight: 900, textTransform: 'uppercase', letterSpacing: '0.25em' }}>
             Modelled after St john's, NL
@@ -574,11 +574,6 @@ export const InteractiveMap: React.FC<InteractiveMapProps> = ({
               onHover={onAreaHover}
             />
           ))}
-          
-          {/* Ocean */}
-          <g>
-            <rect x="0" y="800" width={totalWidth} height="200" fill={!isSunny ? "#0c4a6e" : "#2563eb"} className="transition-all duration-2000" />
-          </g>
         </svg>
       </div>
       <style>{`
